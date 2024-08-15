@@ -3,5 +3,5 @@
 </h1>
 
 <p align="center">
-  <img src="https://github.com/bnussman/beep/blob/main/website/src/assets/dark-square.png" height="600px" />
+  <img src="https://github.com/bnussman/beep/blob/main/website/src/assets/dark.png" height="600px" />
 </p>
